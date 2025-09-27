@@ -1,0 +1,148 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #00acc1, #26c6da);
+}
+
+/* Container utama */
+.container {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 420px;
+  gap: 20px;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: scale(1.02);
+}
+
+/* Audio player */
+.audio-player {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Kontrol audio */
+.audio-controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
+
+.play-button {
+  background: #00acc1;
+  border: none;
+  border-radius: 50%;
+  padding: 15px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.play-button:hover {
+  background: #00838f;
+  transform: scale(1.1);
+}
+
+.play-button svg {
+  fill: #fff;
+}
+
+/* Progress bar */
+.progress-container {
+  flex: 1;
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+}
+
+#progressBar {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #00acc1, #26c6da);
+  transition: width 0.2s linear;
+}
+
+/* Track info */
+#currentTrack {
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Playlist */
+.audio-list {
+  width: 100%;
+}
+
+.upload-label {
+  background: #00acc1;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  display: block;
+  transition: background 0.3s ease;
+}
+
+.upload-label:hover {
+  background: #00838f;
+}
+
+#audio-upload {
+  display: none;
+}
+
+#playList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid #ddd;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+#playList li {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+#playList li:hover {
+  background: #f0f0f0;
+}
+
+#playList li.active {
+  background: #e0f7fa;
+  color: #00838f;
+  font-weight: bold;
+}

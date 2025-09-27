@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <select id="categoryFilter">
+  <option value="all">Semua</option>
+  <option value="elektronik">Elektronik</option>
+  <option value="pakaian">Pakaian</option>
+  <option value="makanan">Makanan</option>
+</select>
+
+<ul id="productList">
+  <li data-category="elektronik">Laptop - Rp 10.000.000</li>
+  <li data-category="elektronik">Headphone - Rp 500.000</li>
+  <li data-category="pakaian">Kaos - Rp 100.000</li>
+  <li data-category="makanan">Roti - Rp 20.000</li>
+  <li data-category="makanan">Kopi - Rp 50.000</li>
+</ul>
+
+<script>
+    const categoryFilter = document.getElementById('categoryFilter');
+
+    categoryFilter.addEventListener('change', (e) => {
+        const selectedCategory = e.target.value;
+
+        const product = document.querySelectorAll('li');
+  
+        product.forEach((item) => {
+            if (selectedCategory === 'all' || item.getAttribute('data-category') === selectedCategory){
+                item.style.display = 'block';
+            }else
+            {
+                item.style.display = 'none';
+            }
+        })
+    })
+
+</script>
+</body>
+</html>

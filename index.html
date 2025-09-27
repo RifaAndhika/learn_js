@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="jobForm">
+    <label>Nama:</label>
+    <input type="text" id="nameInput"><br><br>
+
+    <label>Email:</label>
+    <input type="email" id="emailInput"><br><br>
+
+    <label>Posisi:</label>
+    <select id="positionSelect">
+        <option value="frontend">Frontend Developer</option>
+        <option value="backend">Backend Developer</option>
+        <option value="designer">UI/UX Designer</option>
+    </select><br><br>
+
+    <p id="preview"></p>
+    <button type="submit">Kirim</button>
+
+    </form>
+
+
+    <script>
+        let jobForm = document.getElementById("jobForm");
+        let preview = document.getElementById("preview");
+
+        jobForm.addEventListener("input", (e) => {
+            let target = e.target;
+            let value = target.value;
+            console.log("input berubah di:", target.id, "dengan nilai", value);
+
+        let name = document.getElementById("nameInput").value;
+        let email = document.getElementById("emailInput").value;
+        let position = document.getElementById("positionSelect").value;
+
+        preview.textContent = `Nama: ${name}\nEmail: ${email}\nPosisi: ${position}`;
+
+    });
+        jobForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            alert("Form telah terkirim");
+
+        });
+    </script>
+</body>
+</html>

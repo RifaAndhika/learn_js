@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>To-Do List</h1>
+    <div class="input-group">
+      <input type="text" id="new-task" placeholder="Add new task...">
+      <button id="add-task-btn" onclick="addTask()">Add</button>
+    </div>
+    <ul id="todo-list"></ul>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modal-overlay"></div>
+  <div class="modal-content" id="modal">
+    <h3>Edit Task</h3>
+    <input type="text" id="edit-task-input">
+    <div class="buttons">
+      <button class="save-modal-btn" onclick="saveTask()">Save</button>
+      <button class="cancel-modal-btn" onclick="closeModal()">Cancel</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

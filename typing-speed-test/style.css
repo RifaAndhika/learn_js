@@ -1,0 +1,112 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body dengan gradient background */
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  color: #333;
+  padding: 20px;
+}
+
+/* Judul */
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #222;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Card utama */
+#text-to-type,
+#user-input,
+#result {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 12px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Text yang harus diketik */
+#text-to-type {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  text-align: center;
+  font-weight: 500;
+  color: #444;
+}
+
+/* Input textarea */
+#user-input {
+  height: 120px;
+  border: 2px solid #ddd;
+  resize: none;
+  outline: none;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+#user-input:focus {
+  border-color: #74b9ff;
+  box-shadow: 0 0 8px rgba(116, 185, 255, 0.6);
+}
+
+/* Tombol start */
+#start {
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  background: #74b9ff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+  transition: background 0.3s ease, transform 0.2s ease;
+  margin-bottom: 20px;
+}
+
+#start:hover {
+  background: #0984e3;
+  transform: scale(1.05);
+}
+
+/* Result */
+#result {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #2d3436;
+}
+
+#result p {
+  margin: 0;
+}
+
+#timer span,
+#wpm span {
+  color: #0984e3;
+}
+
+.correct {
+  color: green;
+  font-weight: bold;
+}
+
+.incorrect {
+  color: red;
+  font-weight: bold;
+}
